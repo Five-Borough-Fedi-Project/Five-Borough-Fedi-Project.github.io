@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Masto.NYC child safety standards
+description: "Masto.NYC child safety standards: zero tolerance for child sexual abuse and exploitation, how to report it, and how 5BFP responds."
 ---
 
 Five Borough Fedi Project (5BFP) operates Masto.NYC. These are our published child

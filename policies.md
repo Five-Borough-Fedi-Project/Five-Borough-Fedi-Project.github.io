@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Masto.NYC policies and resources
+description: "Masto.NYC policies and resources: who can join, moderation, blocked servers, child safety, DMCA, and where to find our source code."
 ---
 
 This page lists the operational policies for [Masto.NYC](https://masto.nyc), as well as links to various user resources.

@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 5BFP 2025 transparency report
+description: "Five Borough Fedi Project's 2025 transparency report: income, expenditures, and activity for Masto.NYC in our first full year."
 ---
 
 This report summarizes the activity of the Five Borough Fedi Project (5BFP) during calendar year 2025, including a high-level accounting of the organization’s financial income and expenditures. As a public-service organization that many people entrust with their time, attention, and money, 5BFP presents this report in an effort to show how it has applied its community’s investments over the past calendar year.
