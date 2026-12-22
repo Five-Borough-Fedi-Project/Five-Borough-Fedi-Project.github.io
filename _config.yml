@@ -1,6 +1,8 @@
 domain: 5bfp.org
 url: https://5bfp.org
 title: Five Borough Fedi Project
+tagline: The nonprofit behind Masto.NYC
+lang: en-US
 email: help@masto.nyc
 description: >-
  Five Borough Fedi Project is the nonprofit that owns and
@@ -9,6 +11,16 @@ description: >-
 theme: minima
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+# jekyll-seo-tag reads these for the Organization structured data that search
+# engines use for a knowledge panel. Links only, no scripts or trackers.
+logo: /images/statue.png
+social:
+  name: Five Borough Fedi Project
+  links:
+    - https://masto.nyc/@warren
+    - https://github.com/Five-Borough-Fedi-Project
 defaults:
   -
     scope:

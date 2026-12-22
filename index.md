@@ -1,6 +1,7 @@
 ---
 layout: home
 title: Five Borough Fedi Project
+description: "Five Borough Fedi Project (5BFP) is the New York nonprofit that runs Masto.NYC, a free, ad-free, independent Mastodon server for New York City."
 ---
 
 <img src="images/statue.png" style="margin:10px; float:right; max-width: 50%" alt="A cartoon mastodon dressed like the Statue of Liberty and enjoying a slice of pizza." />

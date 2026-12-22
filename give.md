@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Support Masto.NYC with a donation
+description: "Donate to keep Masto.NYC online. Gifts to Five Borough Fedi Project, a 501(c)(3) nonprofit, are tax-deductible. Give online, by check or by employer match."
 ---
 
 Masto.NYC is a free public service funded by its community. If you love Masto.NYC and you can afford to help support our operations, then you can make a one-time or recurring gift using the form on this page. Donations are tax-deductible where allowed by law.

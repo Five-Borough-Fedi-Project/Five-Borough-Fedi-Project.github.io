@@ -1,13 +1,14 @@
 ---
 layout: page
 title: Welcome to Masto.NYC
+description: "New to Masto.NYC? Start here: get the Android app, fill in your profile, follow #NYC and the starter pack, and learn how to get help."
 ---
 
 <img src="/images/subway.png" alt="A cartoon drawing of Warren, the elephant mascot of Masto.NYC, riding a New York subway car along with various other local critters." />
 
 ## Hello, neighbor!
 
-We’re very happy to have you join us at [Masto.NYC](http://masto.nyc).
+We’re very happy to have you join us at [Masto.NYC](https://masto.nyc).
 
 This page helps you get started with your new account, and provides some information about the server.
 

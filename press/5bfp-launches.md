@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Five Borough Fedi Project launches, bringing independent social media to NYC
+description: "January 2025 press release: Five Borough Fedi Project launches as the nonprofit steward of Masto.NYC, independent social media for New York City."
 ---
 
 _New York City, 6 January 2025_—[Five Borough Fedi Project](https://5bfp.org) (5BFP) formally launched today, a new nonprofit corporation dedicated to providing free, independent, non-commercial social media services for the people and organizations of New York City.

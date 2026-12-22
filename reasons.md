@@ -1,9 +1,10 @@
 ---
 layout: page
 title: Reasons to join Masto.NYC
+description: "Why New Yorkers choose Masto.NYC: a 100% NYC, nonprofit Mastodon server that never sells ads or your data, with moderators who enforce its rules."
 ---
 
-<img src="/images/pizza-rat-left.png" style="float: right; max-width: 50%" /> We are proud to offer plenty of reasons for New Yorkers to choose [Masto.NYC](https://masto.nyc) as their home in the [fediverse](https://en.wikipedia.org/wiki/Fediverse), whether as a main account or as a complement to their presence on other social media platforms.
+<img src="/images/pizza-rat-left.png" style="float: right; max-width: 50%" alt="A cartoon rat carrying a slice of pizza." loading="lazy" /> We are proud to offer plenty of reasons for New Yorkers to choose [Masto.NYC](https://masto.nyc) as their home in the [fediverse](https://en.wikipedia.org/wiki/Fediverse), whether as a main account or as a complement to their presence on other social media platforms.
 
 This page lists the most important ways that Masto.NYC is different from other social media platforms. 
 

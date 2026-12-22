@@ -1,6 +1,7 @@
 ---
 layout: page
 title: 5BFP 2024 transparency report
+description: "Five Borough Fedi Project's 2024 transparency report: income, expenditures, and activity for Masto.NYC in our first year as a nonprofit."
 ---
 
 This report summarizes the activity of the Five Borough Fedi Project (5BFP) during calendar year 2024, including a high-level accounting of the organization’s financial income and expenditures. As a public-service organization that many people entrust with their time, attention, and money, 5BFP presents this report in an effort to show how it has applied its community’s investments over the past calendar year.
@@ -27,7 +28,7 @@ We took in $4,174.68 and spent $1,453.39, for a net gain of $2,721.29. Since 202
 
 ### Income
 
-<img src="income.png" style="float:right; width: 220px" />
+<img src="income.png" style="float:right; width: 220px" alt="Pie chart of 5BFP income in 2024 by source." />
 
 5BFP took in $4,174.68 during 2024:
 
@@ -41,7 +42,7 @@ The lopsided nature of these two funding sources has two causes:
 
 ### Expenditures
 
-<img src="expenditures.png" style="float:right; width: 220px; margin:10px" />
+<img src="expenditures.png" style="float:right; width: 220px; margin:10px" alt="Pie chart of 5BFP expenditures in 2024 by category." />
 
 5BFP spent $1,453.39 during 2024:
 
