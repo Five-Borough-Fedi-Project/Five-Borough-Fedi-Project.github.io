@@ -16,7 +16,7 @@ This page helps you get started with your new account, and provides some informa
 
 Prefer a native app on your phone? Masto.NYC has an official Android app, available now on Google Play:
 
-[<img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" height="60" />](https://play.google.com/store/apps/details?id=nyc.masto.android)
+**[Get the Masto.NYC app on Google Play](https://play.google.com/store/apps/details?id=nyc.masto.android)**
 
 ## Fill in your profile and discover your first follows
 
@@ -30,7 +30,7 @@ When you’re ready to say hello to your neighbors—and to the larger Fediverse
 
 ## Learn about our server
 
-The short [Masto.NYC About page](https://masto.nyc/about) covers the rules we expect our users to follow, the policies that we administators abide by, and a collection of links to other resources. Please review them to get familiar with how things work around here!
+The short [Masto.NYC About page](https://masto.nyc/about) covers the rules we expect our users to follow, the policies that we administrators abide by, and a collection of links to other resources. Please review them to get familiar with how things work around here!
 
 You may want to bookmark the [Masto.NYC status page](https://status.masto.nyc). It provides a running summary of the server’s health, and you can always check it for updates in the event of an outage.
 
