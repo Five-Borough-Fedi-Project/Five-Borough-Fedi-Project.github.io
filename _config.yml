@@ -28,4 +28,4 @@ defaults:
     values:
       image:
         path: /images/subway.png
-        alt: Cartoon image a New York City subway car with various local critters riding it. Passengers include a pigeon, a family of rats, a cockroach wearing a backback, and Warren, the Masto.NYC mascot, an elephant listening music on their headphones.
+        alt: Cartoon image of a New York City subway car with various local critters riding it. Passengers include a pigeon, a family of rats, a cockroach wearing a backpack, and Warren, the Masto.NYC mascot, an elephant listening to music on their headphones.
